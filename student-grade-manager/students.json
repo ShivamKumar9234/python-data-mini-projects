@@ -1,0 +1,52 @@
+{
+    "BT25CSE008": {
+        "name": "Shivam Kumar",
+        "subjects": {
+            "PTSM": {
+                "marks": 45.0,
+                "credits": 4
+            },
+            "DSPD": {
+                "marks": 50.0,
+                "credits": 5
+            },
+            "IOOM": {
+                "marks": 46.0,
+                "credits": 4
+            },
+            "COA": {
+                "marks":43.0,
+                "credits":4
+            },
+            "Software Lab I":{
+                "marks":51.0,
+                "credits":2
+            }
+        }
+    },
+    "BT25CSE001": {
+        "name": "Sahil Soni",
+        "subjects": {
+            "DSPD": {
+                "marks": 89.0,
+                "credits": 5
+            },
+            "IOOM": {
+                "marks": 78.0,
+                "credits": 4
+            },
+            "COA": {
+                "marks": 93.0,
+                "credits": 4
+            },
+            "PTSM": {
+                "marks": 88.0,
+                "credits": 4
+            },
+            "Software Lab I": {
+                "marks": 94.0,
+                "credits": 2
+            }
+        }
+    }
+}
