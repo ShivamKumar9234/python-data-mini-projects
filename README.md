@@ -12,5 +12,5 @@ A CLI-based student record and CGPA management system built using Python (`json`
   - Class Analytics dashboard showing class average CGPA, topper, lowest CGPA, and pass/fail counts.
 - **How to Run:**
   ```bash
-  cd 01-vnit-cgpa-manager
+  cd student-grade-manager
   python main.py
