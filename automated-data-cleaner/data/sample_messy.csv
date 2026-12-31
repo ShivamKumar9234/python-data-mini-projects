@@ -1,0 +1,10 @@
+order_id,city,category,order_amount,delivery_mins,payment_status,order_date
+ORD-1001,Nagpur,Grocery,"₹450.00",18,Paid,2026-12-10
+ ORD-1001,nagpur ,grocery ,"450",18,paid,10/12/2026
+ORD-1002,Patna,Snacks,"1,299",32,Pending,2026-12-11
+ORD-1003,Ranchi,Beverages,N/A,27,Paid,2026-12-11
+ORD-1004,PATNA,Grocery,-120,15,Failed,invalid-date
+ORD-1005,,Dairy,"640.50",420,Paid,2026-12-12
+ORD-1006,Nagpur,Snacks,"890",abc,paid,12-12-2026
+ORD-1007,Bhopal,Grocery,"0",22,Paid,2026-12-13
+ORD-1008,Indore,Snacks,"550",Unpaid,2025-12-13

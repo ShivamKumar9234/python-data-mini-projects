@@ -1,0 +1,10 @@
+order_id,city,category,order_amount,delivery_mins,payment_status,order_date,amount_issue_flag,delivery_outlier_flag
+ORD-1001,Nagpur,Grocery,450.0,18.0,Paid,2026-10-12,False,False
+ORD-1001,Nagpur,Grocery,450.0,18.0,Paid,2026-12-10,False,False
+ORD-1002,Patna,Snacks,1299.0,32.0,Pending,2026-11-12,False,False
+ORD-1003,Ranchi,Beverages,595.25,27.0,Paid,2026-11-12,False,False
+ORD-1004,Patna,Grocery,-120.0,15.0,Failed,,True,False
+ORD-1005,Unknown,Dairy,640.5,420.0,Paid,2026-12-12,False,True
+ORD-1006,Nagpur,Snacks,890.0,20.0,Paid,2026-12-12,False,False
+ORD-1007,Bhopal,Grocery,0.0,22.0,Paid,2026-12-13,True,False
+ORD-1008,Indore,Snacks,550.0,20.0,2025-12-13,,False,False
